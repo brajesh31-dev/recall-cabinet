@@ -1,0 +1,3 @@
+# Support
+
+For a functional problem, provide the browser and version, viewport, motion preference, selected topic, virtual day, card title and actions needed to reproduce it. All case values are fictional; no personal learner identity, actual private record or account details are needed. Check the local server and the catalogue retry before reporting a loading problem. For a question about a model decision see [model documentation](docs/MODEL.md); for interpretation see [provenance](docs/PROVENANCE.md). For security concerns see [security guidance](SECURITY.md), rather than opening a public report with sensitive details. This preview has no service-level commitment, real-world learning guarantees or individual educational advice.
