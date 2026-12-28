@@ -1,0 +1,16 @@
+name: Case content concern
+description: Suggest a correction to an original fictional case.
+body:
+  - type: input
+    id: card
+    attributes:
+      label: Card title
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Concern and authoritative reference
+      description: Describe the issue without including real personal data or copied participant work.
+    validations:
+      required: true
