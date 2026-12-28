@@ -43,6 +43,12 @@ cards.json -> validation -> immutable state -> due queue
 
 The model is a small pure ES module; the browser adapter is separate. The only runtime data request is the deck on the same origin. User choices exist only in JavaScript memory. The UI uses native inputs and buttons, a local original vector illustration, and no external fonts. The source preview contains neither an active distribution package nor a license grant.
 
+## Verified source preview
+
+[Live Recall Cabinet](https://brajesh31-dev.github.io/recall-cabinet/)
+
+At exact reconstructed source commit `595a913ad412a600c3edf37eab5bf19113d53235`, [Pages and hosted browser verification](https://github.com/brajesh31-dev/recall-cabinet/actions/runs/52247818177) and [CodeQL](https://github.com/brajesh31-dev/recall-cabinet/actions/runs/52247818323) succeeded. Nine local model/static tests include 256 independent eight-answer histories (2,048 transitions). The hosted browser harness passed its eight viewport/motion configurations. Nine public resources matched exact bytes; an unknown route returned genuine HTTP 404. Direct live inspection answered the fictional unfamiliar-service case with the recommended privacy response: 12→11 due, one return on virtual day 1, then Undo returned exactly 12 due and zero recorded answers. All four security alert lists showed zero open findings. No license or package publication; no actual learning claims.
+
 ## Documentation
 
 - [Model and worked examples](docs/MODEL.md)
