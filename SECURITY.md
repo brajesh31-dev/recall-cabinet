@@ -1,0 +1,7 @@
+# Security and privacy
+
+The threat model covers untrusted content displayed from the local catalogue, unwanted outbound requests and accidental collection of private information. The application has no authentication, backend, storage, user-generated string fields, API keys, analytics or automated external communications. The only dynamic fetch is a fixed same-origin JSON path. External documentation links require a visitor action and are not embedded. Browser and hosting infrastructure may retain ordinary request or navigation logs; that is outside the app's JavaScript.
+
+The card validator constrains shape, options, IDs and allowed reference keys. The renderer assigns textContent and creates elements explicitly; there is no dynamic HTML insertion or eval. A page CSP constrains scripts, styles, images and connections to self and denies objects, base changes and form submissions. This is a defense-in-depth control, not a complete security guarantee; same-origin compromise or a modified application can still change behavior. No visitor should put confidential data into a modified fork or report.
+
+Report reproducible security concerns privately through the repository's security reporting interface if enabled, or wait for a verified private channel. Do not post personal information, tokens, unpublished records or exploit details in a public issue. Include the affected path, expected and actual behavior, and safe fictional reproduction. No guarantee of a response interval or bounty is made.
