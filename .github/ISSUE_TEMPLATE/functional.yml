@@ -1,0 +1,16 @@
+name: Functional problem
+description: Report a reproducible fictional workshop issue.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: Include virtual day, topic, card and browser. No real records.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
